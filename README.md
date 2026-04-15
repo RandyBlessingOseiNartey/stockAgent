@@ -21,7 +21,7 @@ StockAgent is a multi-agent AI system that generates professional equity researc
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/stockagent.git
+git clone https://github.com/RandyBlessingOseiNartey/stockAgent.git
 cd stockagent
 ```
 
